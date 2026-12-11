@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 配色取实验讲义界面参考图里的青色系 -->
+    <color name="brand">#FF0E7B76</color>          <!-- 顶栏、主按钮 -->
+    <color name="brand_dark">#FF0A5F5B</color>     <!-- 状态栏，比顶栏再深一档 -->
+    <color name="bg_page">#FFF4F6F6</color>        <!-- 页面底色 -->
+    <color name="bg_viewfinder">#FFE8EDEC</color>  <!-- 预览区空态底色 -->
+    <color name="text_main">#FF1F2A2A</color>
+    <color name="text_sub">#FF7A8A8A</color>
+</resources>

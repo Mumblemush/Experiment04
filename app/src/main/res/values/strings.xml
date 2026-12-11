@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">实验四 Intent</string>
+
+    <!-- 实验一：图片选择与预览 -->
+    <string name="title_photo">图片选择</string>
+    <string name="empty_image">暂无图片</string>
+    <string name="pick_image">选择图片</string>
+    <string name="repick_image">重新选择</string>
+    <string name="pick_failed">打不开这张图片，换一张试试</string>
+
+    <!-- 进入实验二的入口 -->
+    <string name="entry_toolbox">工具箱</string>
+
+    <!-- 实验二：Intent 工具箱 -->
+    <string name="title_toolbox">Intent 工具箱</string>
+    <string name="btn_web">打开网页</string>
+    <string name="btn_dial">打开拨号界面</string>
+    <string name="btn_sms">编辑短信</string>
+    <string name="btn_map">打开地图</string>
+    <string name="btn_mail">编辑邮件</string>
+    <string name="btn_share">分享文本</string>
+    <string name="btn_settings">打开系统设置</string>
+    <string name="toolbox_tip">每个按钮只打开对应的系统界面，把内容填好交给你，不会直接拨号、发送或分享。设备上没有能处理该操作的应用时会弹提示。</string>
+</resources>

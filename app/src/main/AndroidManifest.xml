@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        实验一用的是系统 Photo Picker（Android 13+ 原生），选中的图片由系统临时授权读取，
+        因此这里不需要申请 READ_MEDIA_IMAGES 等任何存储权限——正是"媒体访问隐私保护"的体现。
+        实验二的隐式 Intent 也都不需要额外权限。
+    -->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Experiment04">
+
+        <!-- 实验一：图片选择与预览 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 实验二：隐式 Intent 工具箱 -->
+        <activity
+            android:name=".IntentToolboxActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

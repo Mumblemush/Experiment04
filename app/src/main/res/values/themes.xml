@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 固定浅色 + 无 ActionBar：顶栏都是自绘的，不再依赖系统标题栏 -->
+    <style name="Base.Theme.Experiment04" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/brand_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/bg_page</item>
+        <item name="android:navigationBarColor">@color/bg_page</item>
+    </style>
+
+    <style name="Theme.Experiment04" parent="Base.Theme.Experiment04" />
+
+    <!-- 工具箱页 7 个按钮共用的样式，避免每处重复写尺寸和配色 -->
+    <style name="ToolboxButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="backgroundTint">@color/brand</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+</resources>
